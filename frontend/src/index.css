@@ -1,0 +1,80 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#f4f4f4;
+
+}
+
+#root{
+
+    width:100%;
+
+}
+
+.container{
+
+    width:700px;
+
+    margin:40px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+
+}
+
+h1{
+
+    margin-bottom:20px;
+
+}
+
+h2{
+
+    margin-top:20px;
+
+    margin-bottom:15px;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:10px;
+
+    margin-bottom:10px;
+
+}
+
+button{
+
+    padding:10px 20px;
+
+    cursor:pointer;
+
+    margin-right:10px;
+
+}
+
+.card{
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+    padding:10px;
+
+    margin-top:10px;
+
+}
